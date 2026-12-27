@@ -1,0 +1,9 @@
+test_image_process (test_media_guard.MediaGuard.test_image_process) ... ok
+test_pdf_text_in_restricted_child (test_media_guard.MediaGuard.test_pdf_text_in_restricted_child) ... ok
+test_read_write_and_network_boundaries (test_media_guard.MediaGuard.test_read_write_and_network_boundaries) ... ok
+test_symlink_and_unknown_setting_fail_closed (test_media_guard.MediaGuard.test_symlink_and_unknown_setting_fail_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.403s
+
+OK

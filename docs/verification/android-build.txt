@@ -1,0 +1,44 @@
+warning: [options] bootstrap class path not set in conjunction with -source 8
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+Note: android/MainActivity.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+4 warnings
+App Bundle information
+------------
+Feature modules:
+	Feature module: base
+		File: assets/mobile.css
+		File: assets/geist.woff2
+		File: assets/chat.js
+		File: assets/sound.js
+		File: assets/profile.js
+		File: assets/notebook.js
+		File: assets/core.js
+		File: assets/mark.svg
+		File: assets/LICENSE-markdown-it
+		File: assets/endpoints.json
+		File: assets/chat.css
+		File: assets/answer.js
+		File: assets/catalog.js
+		File: assets/LICENSE-geist
+		File: assets/LICENSE-lucide
+		File: assets/attachments.js
+		File: assets/mobile.js
+		File: assets/icons.js
+		File: assets/common.js
+		File: assets/index.html
+		File: assets/markdown-it.js
+		File: assets/workspace.js
+		File: assets/style.css
+		File: dex/classes.dex
+		File: res/drawable/app_icon.xml
+APK signature verified · v2 false · v3 true
+package: name='ai.ritik.workspace' versionCode='2' versionName='1.1.0' platformBuildVersionName='16' platformBuildVersionCode='36' compileSdkVersion='36' compileSdkVersionCodename='16'
+targetSdkVersion:'36'
+uses-permission: name='android.permission.INTERNET'
+application-label:'Ritik AI'
+launchable-activity: name='ai.ritik.workspace.MainActivity'  label='' icon=''
+Ritik-AI-test.apk: OK
+Ritik-AI-unsigned.aab: OK

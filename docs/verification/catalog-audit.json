@@ -1,0 +1,87 @@
+{
+  "observed": "2026-12-25",
+  "catalog_sha256": "963a83c8e580e2762aba4db8aa091b044932178438772662239750663953d525",
+  "unique": 335,
+  "latest_version_dates": 11,
+  "primary_categories": 24,
+  "sources": {
+    "ai-agents": {
+      "selected": 45,
+      "received": 100,
+      "sha256": "dd0da870662e182b9669aed248b9fc70a7e8ccf4b0d858208669e88071a8a378",
+      "incomplete": false
+    },
+    "ai": {
+      "selected": 29,
+      "received": 100,
+      "sha256": "6336145fcec4d2a6a8fe2a60ff654531b2dd485f459b29159176c077847b9883",
+      "incomplete": false
+    },
+    "code-generation": {
+      "selected": 19,
+      "received": 100,
+      "sha256": "8650c4b3222d15e1adb9f14a9d99d2124b1b78def16c532b06b93a89b682ce4a",
+      "incomplete": false
+    },
+    "data-science": {
+      "selected": 30,
+      "received": 100,
+      "sha256": "f38c81956ef3ca9f8fadeffe22c809a5358809a3e9f82e4263e22197fedf15be",
+      "incomplete": false
+    },
+    "generative-ai": {
+      "selected": 39,
+      "received": 100,
+      "sha256": "77e9fbb59d91da408f4926b006d4f80fac1ce2115530501b3d3312c1b3666004",
+      "incomplete": false
+    },
+    "image-generation": {
+      "selected": 22,
+      "received": 100,
+      "sha256": "84c8fbf6b8b1efb3abf26ab83602126bcc17d2c09e878c90b8fc0d35721af034",
+      "incomplete": false
+    },
+    "llm": {
+      "selected": 23,
+      "received": 100,
+      "sha256": "a10f4a8804b3b20a0fd462bf387fb5642bb446ec0b4af7179cb851e030232152",
+      "incomplete": false
+    },
+    "machine-learning": {
+      "selected": 19,
+      "received": 100,
+      "sha256": "3d81298312fdf2d0f4c87cfa22475292e7586d212bff6f6380ac2fa627ccde54",
+      "incomplete": false
+    },
+    "rag": {
+      "selected": 27,
+      "received": 100,
+      "sha256": "2d8bf488af0cb8ecfb1837bbd9f2538852ddffb86d2ffa8c4072853ffb871538",
+      "incomplete": false
+    },
+    "speech-recognition": {
+      "selected": 29,
+      "received": 100,
+      "sha256": "ec0b85d92c7434ff032292b3aa4a7decab5bbd14d47b5b85e683169e506264f0",
+      "incomplete": false
+    },
+    "text-to-speech": {
+      "selected": 28,
+      "received": 100,
+      "sha256": "214e176b14b5735cb54c93232f753a96325d197e8863870ce8aa9b7997c2ec7c",
+      "incomplete": false
+    },
+    "vector-database": {
+      "selected": 12,
+      "received": 100,
+      "sha256": "523326e6b9098605411302fa3d696340395b7543509913f82b7efb139c3ea464",
+      "incomplete": false
+    },
+    "video-generation": {
+      "selected": 13,
+      "received": 100,
+      "sha256": "0d1059e78f912c4326735fb9dbfa289b4d4d957eedae166a0cd66f3e9eb10414",
+      "incomplete": false
+    }
+  }
+}

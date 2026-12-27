@@ -1,0 +1,15 @@
+.runtime/
+.studio/
+backups/
+__pycache__/
+node_modules/
+*.pyc
+*.env
+.env.*
+!.env.example
+qa-results/
+.ruff_cache/
+
+*.gpg
+
+releases/

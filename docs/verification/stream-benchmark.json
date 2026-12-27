@@ -1,0 +1,11 @@
+{
+  "bytes": 2466709,
+  "rows": 100001,
+  "reference": 100000,
+  "matched": 100000,
+  "unmatched": 1,
+  "wall_seconds": 16.947,
+  "cpu_seconds": 16.547,
+  "prior_peak_kib": 29744,
+  "peak_kib": 31792
+}

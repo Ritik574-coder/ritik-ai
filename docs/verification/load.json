@@ -1,0 +1,33 @@
+{
+  "tasks": 2000,
+  "python_address_space_mib": 384,
+  "seed_ms": 1382.72,
+  "peak_rss_kib": 44976,
+  "db_bytes": 2084864,
+  "loopback": {
+    "identity": {
+      "encoding": "identity",
+      "bytes": 801329,
+      "elapsed_ms": 218.87,
+      "cpu_ms": 162.07
+    },
+    "gzip": {
+      "encoding": "gzip",
+      "bytes": 22610,
+      "elapsed_ms": 163.79,
+      "cpu_ms": 135.33
+    },
+    "no_change": {
+      "encoding": "gzip",
+      "bytes": 577,
+      "elapsed_ms": 18.51,
+      "cpu_ms": 14.95
+    },
+    "one_edit": {
+      "encoding": "gzip",
+      "bytes": 810,
+      "elapsed_ms": 21.96,
+      "cpu_ms": 15.48
+    }
+  }
+}

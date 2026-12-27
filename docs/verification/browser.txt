@@ -1,0 +1,18 @@
+Initial page {"dom_ms":794,"heap_bytes":3448512,"resources":[["style.css",7607,30886],["app.js",7172,20167],["core.js",4664,12110],["sound.js",1505,3342],["icons.js",6593,24732],["state",773,773],["mark.svg",551,551],["player.js",1922,4377],["projects.js",3567,9693],["provider.js",3973,10207],["workspace.js",8827,26251],["geist.woff2",28356,28356],["work",457,457],["planning.js",9881,30985],["mark.svg",551,551]]}
+PASS calendar routines, all-day exceptions, drag, ICS download and import
+PASS phase assignment and filters, paged lists, versioned quality checks, history and exports, lineage trace, reviewed provider fallback
+PASS incremental workspace reads, another tab's insert and deletion, draft protection
+Layout and runtime errors []
+PASS workspace Chrome, recurrence, cross-view drag, search, profiling, discovery UI, workflows, timer, restart, responsive, sampled axe checks
+PASS Chat desktop and phone, mocked providers, review, history, sources, export, deletion, sampled axe checks
+PASS mixed files in Chat, planner and dataset library, per-file failures, persistence, raw data exclusion, layout and accessibility
+PASS full-file scorecard with reference and history
+PASS saved and displayed video frame thumbnail
+PASS reviewed local render workflow with a saved MP4 preset
+PASS no-key editor trim, processed preview, send mix, slideshow, MP4 import, seek, trim, original & replacement audio, project reload
+PASS navigation, persistence, reference, mocked speech pause/resume, split, undo, MP3
+PASS MediaRecorder with a silent virtual input
+PASS mocked writing, skill comparison, interview, transcription, SRT, translation
+PASS podcast, generated audio selection, rendered video playback metadata and MP4
+PASS consent, reload while paused, spending limit
+PASS backup reimport, menu, 30 workspaces at desktop and phone widths []

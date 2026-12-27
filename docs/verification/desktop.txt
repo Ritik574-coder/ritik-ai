@@ -1,0 +1,4 @@
+72 packaged application files matched checkout
+PASS native GTK window and workspace d9b7c50eb01d17e29276
+dbus-daemon[58895]: Cannot setup inotify for '/usr/share/dbus-1/session.d'; error 'No space left on device'
+PASS private Ubuntu keyring: restart, lookup, key replacement protection and deletion

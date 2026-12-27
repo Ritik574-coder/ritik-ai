@@ -1,0 +1,14 @@
+{
+  "verified_files": 135,
+  "media_files": 134,
+  "tables_with_original_data_preserved": 23,
+  "added_migration_keys": [
+    "chatSchema",
+    "syncSchema",
+    "syncStore"
+  ],
+  "database_opens": 2,
+  "schema": 3,
+  "integrity_check": "ok",
+  "foreign_key_violations": 0
+}

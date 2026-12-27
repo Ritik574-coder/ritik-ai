@@ -1,0 +1,133 @@
+test_local_offline (test_api.Api.test_local_offline) ... ok
+test_local_semantic_review (test_api.Api.test_local_semantic_review) ... ok
+test_normalized_podcast (test_api.Api.test_normalized_podcast) ... ok
+test_pitch (test_api.Api.test_pitch) ... ok
+test_private_server (test_api.Api.test_private_server) ... {"event": "http", "status": 401, "method": "POST", "time": 1798276649.186239}
+{"event": "http", "status": 409, "method": "POST", "time": 1798276649.487364}
+{"event": "http", "status": 401, "method": "POST", "time": 1798276649.5565512}
+{"event": "http", "status": 400, "method": "POST", "time": 1798276649.5647545}
+{"event": "http", "status": 400, "method": "POST", "time": 1798276649.5701103}
+{"event": "http", "status": 400, "method": "POST", "time": 1798276649.576442}
+{"event": "http", "status": 403, "method": "POST", "time": 1798276649.6009052}
+ok
+test_all_day_folded_roundtrip (test_calendar.Calendar.test_all_day_folded_roundtrip) ... ok
+test_all_day_rebase_and_timed_instants (test_calendar.Calendar.test_all_day_rebase_and_timed_instants) ... ok
+test_gap_does_not_consume_count (test_calendar.Calendar.test_gap_does_not_consume_count) ... ok
+test_invalid_file_is_atomic (test_calendar.Calendar.test_invalid_file_is_atomic) ... ok
+test_month_end_and_inclusive_limit (test_calendar.Calendar.test_month_end_and_inclusive_limit) ... ok
+test_move_one_and_reminder_cursor (test_calendar.Calendar.test_move_one_and_reminder_cursor) ... ok
+test_unskip_future_and_extend_exhausted_series (test_calendar.Calendar.test_unskip_future_and_extend_exhausted_series) ... ok
+test_changed_or_duplicate_message_does_not_send (test_chat.ChatTests.test_changed_or_duplicate_message_does_not_send) ... ok
+test_claude_messages_and_openai_completion_limit (test_chat.ChatTests.test_claude_messages_and_openai_completion_limit) ... ok
+test_cloud_routes_and_prompt (test_chat.ChatTests.test_cloud_routes_and_prompt) ... ok
+test_deep_research_query_review_and_brave_key_isolation (test_chat.ChatTests.test_deep_research_query_review_and_brave_key_isolation) ... ok
+test_failed_keyring_save_and_voice_metadata_lifecycle (test_chat.ChatTests.test_failed_keyring_save_and_voice_metadata_lifecycle) ... ok
+test_failure_no_automatic_retry_or_secret_in_db (test_chat.ChatTests.test_failure_no_automatic_retry_or_secret_in_db) ... ok
+test_interactive_response_budgets (test_chat.ChatTests.test_interactive_response_budgets) ... ok
+test_link_filter (test_chat.ChatTests.test_link_filter) ... ok
+test_memory_bound_history_pagination_and_delete (test_chat.ChatTests.test_memory_bound_history_pagination_and_delete) ... ok
+test_no_key_search_and_save (test_chat.ChatTests.test_no_key_search_and_save) ... ok
+test_ollama_installed_only (test_chat.ChatTests.test_ollama_installed_only) ... ok
+test_sarvam_spending_gate (test_chat.ChatTests.test_sarvam_spending_gate) ... ok
+test_saved_provider_reopen_and_deletion (test_chat.ChatTests.test_saved_provider_reopen_and_deletion) ... ok
+test_scope (test_chat.ChatTests.test_scope) ... ok
+test_sessions_expire_disconnect_or_deny_wrong_provider (test_chat.ChatTests.test_sessions_expire_disconnect_or_deny_wrong_provider) ... ok
+test_all_ratios (test_features.Features.test_all_ratios) ... ok
+test_assets_are_pinned_to_the_server (test_features.Features.test_assets_are_pinned_to_the_server) ... ok
+test_audio_export (test_features.Features.test_audio_export) ... ok
+test_budget_reserves_uncertain_attempts_and_duplicates (test_features.Features.test_budget_reserves_uncertain_attempts_and_duplicates) ... ok
+test_invalid_video (test_features.Features.test_invalid_video) ... ok
+test_merge (test_features.Features.test_merge) ... ok
+test_provider_contracts (test_features.Features.test_provider_contracts) ... ok
+test_reopen_versions_and_conflict (test_features.Features.test_reopen_versions_and_conflict) ... ok
+test_resume (test_features.Features.test_resume) ... ok
+test_speech_receipt_and_no_retry (test_features.Features.test_speech_receipt_and_no_retry) ... ok
+test_timeline_bounds_and_silence (test_features.Features.test_timeline_bounds_and_silence) ... ok
+test_unsafe_media (test_features.Features.test_unsafe_media) ... ok
+test_calendar (test_integrations.Integrations.test_calendar) ... ok
+test_webhook_approval (test_integrations.Integrations.test_webhook_approval) ... ok
+test_image_process (test_media_guard.MediaGuard.test_image_process) ... ok
+test_pdf_text_in_restricted_child (test_media_guard.MediaGuard.test_pdf_text_in_restricted_child) ... ok
+test_read_write_and_network_boundaries (test_media_guard.MediaGuard.test_read_write_and_network_boundaries) ... ok
+test_symlink_and_unknown_setting_fail_closed (test_media_guard.MediaGuard.test_symlink_and_unknown_setting_fail_closed) ... ok
+test_contract_history_privacy_and_idempotency (test_quality.Quality.test_contract_history_privacy_and_idempotency) ... ok
+test_invalid_json_and_numeric_distinctness (test_quality.Quality.test_invalid_json_and_numeric_distinctness) ... ok
+test_rejections_and_rollbacks (test_quality.Quality.test_rejections_and_rollbacks) ... ok
+test_scope_and_retention (test_quality.Quality.test_scope_and_retention) ... ok
+test_typed_values (test_quality.Quality.test_typed_values) ... ok
+test_bounded_reads_and_concurrency (test_quality_stream.StreamChecks.test_bounded_reads_and_concurrency) ... ok
+test_cancel_conflict_and_scope (test_quality_stream.StreamChecks.test_cancel_conflict_and_scope) ... ok
+test_complete_stream_and_private_reference (test_quality_stream.StreamChecks.test_complete_stream_and_private_reference) ... ok
+test_composite_preserves_zeros_unicode_and_multiline (test_quality_stream.StreamChecks.test_composite_preserves_zeros_unicode_and_multiline) ... ok
+test_failed_scan_no_partial_report (test_quality_stream.StreamChecks.test_failed_scan_no_partial_report) ... ok
+test_jsonl_type_and_sample_parity (test_quality_stream.StreamChecks.test_jsonl_type_and_sample_parity) ... ok
+test_access (test_recovery.Recovery.test_access) ... ok
+test_discovery_recovery (test_recovery.Recovery.test_discovery_recovery) ... ok
+test_profile (test_recovery.Recovery.test_profile) ... ok
+test_public_repository_review (test_recovery.Recovery.test_public_repository_review) ... ok
+test_reconcile (test_recovery.Recovery.test_reconcile) ... ok
+test_referenced_media (test_recovery.Recovery.test_referenced_media) ... ok
+test_release_provenance (test_recovery.Recovery.test_release_provenance) ... ok
+test_render_interrupt_and_cancel (test_recovery.Recovery.test_render_interrupt_and_cancel) ... ok
+test_restore (test_recovery.Recovery.test_restore) ... ok
+test_seed (test_recovery.Recovery.test_seed) ... ok
+test_thumbnail_cleanup (test_recovery.Recovery.test_thumbnail_cleanup) ... ok
+test_url_and_limits (test_recovery.Recovery.test_url_and_limits) ... ok
+test_verify_manual_and_soft_disable (test_recovery.Recovery.test_verify_manual_and_soft_disable) ... ok
+test_mp3 (test_studio.Core.test_mp3) ... ok
+test_multipart (test_studio.Core.test_multipart) ... ok
+test_no_retry_or_external_errors (test_studio.Core.test_no_retry_or_external_errors) ... ok
+test_reference_limits (test_studio.Core.test_reference_limits) ... ok
+test_assets (test_studio.LocalServer.test_assets) ... {"event": "http", "status": 404, "method": "GET", "time": 1798276683.5289702}
+{"event": "http", "status": 404, "method": "GET", "time": 1798276683.5321655}
+{"event": "http", "status": 404, "method": "GET", "time": 1798276683.534843}
+{"event": "http", "status": 404, "method": "GET", "time": 1798276683.5367987}
+ok
+test_create (test_studio.LocalServer.test_create) ... ok
+test_invalid_input (test_studio.LocalServer.test_invalid_input) ... {"event": "http", "status": 400, "method": "POST", "time": 1798276684.0687351}
+{"event": "http", "status": 400, "method": "POST", "time": 1798276684.072959}
+{"event": "http", "status": 400, "method": "POST", "time": 1798276684.077552}
+{"event": "http", "status": 400, "method": "POST", "time": 1798276684.0823455}
+{"event": "http", "status": 400, "method": "POST", "time": 1798276684.0865762}
+{"event": "http", "status": 400, "method": "POST", "time": 1798276684.094568}
+ok
+test_list (test_studio.LocalServer.test_list) ... ok
+test_mp3_endpoint (test_studio.LocalServer.test_mp3_endpoint) ... ok
+test_saved_and_inline (test_studio.LocalServer.test_saved_and_inline) ... ok
+test_security (test_studio.LocalServer.test_security) ... {"event": "http", "status": 403, "method": "POST", "time": 1798276684.939728}
+{"event": "http", "status": 403, "method": "POST", "time": 1798276684.9433098}
+{"event": "http", "status": 403, "method": "POST", "time": 1798276684.9474432}
+{"event": "http", "status": 403, "method": "POST", "time": 1798276684.9534907}
+{"event": "http", "status": 400, "method": "POST", "time": 1798276685.191909}
+ok
+test_deletion_timer_and_worker (test_sync.WorkspaceSync.test_deletion_timer_and_worker) ... ok
+test_edit_coalescing_deps_and_rollback (test_sync.WorkspaceSync.test_edit_coalescing_deps_and_rollback) ... ok
+test_expired_cursor_gets_full_snapshot (test_sync.WorkspaceSync.test_expired_cursor_gets_full_snapshot) ... ok
+test_project_and_date_window (test_sync.WorkspaceSync.test_project_and_date_window) ... ok
+test_recurring_task_and_project_copy (test_sync.WorkspaceSync.test_recurring_task_and_project_copy) ... ok
+test_scope_and_restart (test_sync.WorkspaceSync.test_scope_and_restart) ... ok
+test_private_terminal_and_http (test_vault.LockedLaunch.test_private_terminal_and_http) ... ok
+test_owner_requirement_follows_data (test_vault.Protection.test_owner_requirement_follows_data) ... ok
+test_encrypted_roundtrip (test_vault.Vault.test_encrypted_roundtrip) ... ok
+test_sealed_configuration (test_vault.Vault.test_sealed_configuration) ... ok
+test_worker_recovers_and_deduplicates (test_worker.WorkerRestart.test_worker_recovers_and_deduplicates) ... ok
+test_no_slot (test_workspace.Suggestions.test_no_slot) ... ok
+test_proposal_and_conflict_recheck (test_workspace.Suggestions.test_proposal_and_conflict_recheck) ... ok
+test_trends_preserve_observed_counts_and_split_midnight (test_workspace.Suggestions.test_trends_preserve_observed_counts_and_split_midnight) ... ok
+test_automation (test_workspace.Workspace.test_automation) ... ok
+test_automation_progress_and_summary (test_workspace.Workspace.test_automation_progress_and_summary) ... ok
+test_automation_target_identity (test_workspace.Workspace.test_automation_target_identity) ... ok
+test_catchup (test_workspace.Workspace.test_catchup) ... ok
+test_context_scope (test_workspace.Workspace.test_context_scope) ... ok
+test_graph_transaction (test_workspace.Workspace.test_graph_transaction) ... ok
+test_ics (test_workspace.Workspace.test_ics) ... ok
+test_migration (test_workspace.Workspace.test_migration) ... ok
+test_recurring_task (test_workspace.Workspace.test_recurring_task) ... ok
+test_review_queue (test_workspace.Workspace.test_review_queue) ... ok
+test_timer (test_workspace.Workspace.test_timer) ... ok
+test_zone (test_workspace.Workspace.test_zone) ... ok
+
+----------------------------------------------------------------------
+Ran 106 tests in 58.602s
+
+OK

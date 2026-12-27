@@ -1,0 +1,34 @@
+{
+  "migrate_and_python_startup_ms": 469.72,
+  "peak_python_rss_kib": 35296,
+  "js_gzip_initial": 48194,
+  "js_gzip_all": 173058,
+  "js_raw_all": 498646,
+  "db_bytes": 888832,
+  "commands": {
+    "read": {
+      "cpu_ms_total": 227.4,
+      "median_ms": 7.49,
+      "p95_ms": 9.72,
+      "response_bytes": 98187
+    },
+    "incremental": {
+      "cpu_ms_total": 82.0,
+      "median_ms": 2.71,
+      "p95_ms": 3.3,
+      "response_bytes": 7156
+    },
+    "search": {
+      "cpu_ms_total": 58.6,
+      "median_ms": 1.83,
+      "p95_ms": 2.5,
+      "response_bytes": 951
+    },
+    "list": {
+      "cpu_ms_total": 225.2,
+      "median_ms": 7.4,
+      "p95_ms": 8.37,
+      "response_bytes": 21672
+    }
+  }
+}

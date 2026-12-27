@@ -1,0 +1,57 @@
+name: Ritik AI verification
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    env:
+      STUDIO_HOME: /tmp/studio-ci-home
+      STUDIO_DISCOVERY: "0"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: sudo apt-get update && sudo apt-get install -y libseccomp2 gnupg ffmpeg python3-pil libmp3lame0 poppler-utils fonts-noto-core python3-gi gir1.2-gtk-3.0 gir1.2-webkit2-4.1 gir1.2-secret-1 dbus-x11 gnome-keyring xvfb xauth desktop-file-utils
+      - run: npm ci --prefix tests --ignore-scripts
+      - run: npm audit --prefix tests --audit-level=high
+      - run: sh ops/markdown/check.sh
+      - run: |
+          export PATH=/usr/bin:$PATH
+          python3 -B -m unittest discover -s tests -v
+          python3 -B tests/launcher.py
+          python3 -B tests/benchmark.py
+          python3 -B tests/load_workspace.py
+          python3 -B tests/scheduling_simulation.py
+          python3 -B tests/storage_observation.py --seconds 90
+          python3 -B tests/portable_recovery.py
+      - run: |
+          node tests/test_sound.mjs
+          mkdir -p /tmp/studio-ci
+          export SCREENSHOTS=/tmp/studio-ci/
+          export CHROME=$(command -v google-chrome)
+          export PYTHONPATH=/usr/lib/python3/dist-packages
+          node tests/media-ui.cjs
+          node tests/workspace-ui.cjs
+          node tests/schedule-ui.cjs
+          node tests/chat-ui.cjs
+          node tests/file-flows.cjs
+          node tests/ui.cjs
+      - name: Test the packaged desktop window and isolated keyring
+        run: |
+          sh ops/build-deb.sh
+          dpkg-deb -x releases/ritik-ai_1.2.0-1_all.deb /tmp/ritik-package
+          /usr/bin/python3 -B tests/keyring_roundtrip.py
+          dbus-run-session -- xvfb-run -a /usr/bin/python3 -B tests/native_smoke.py /tmp/ritik-package/usr/lib/ritik-ai
+          GDK_BACKEND=x11 WEBKIT_DISABLE_DMABUF_RENDERER=1 dbus-run-session -- xvfb-run -a /usr/bin/python3 -B tests/native_chat.py
+      - run: sh ops/package.sh
+      - run: /usr/bin/python3 -B tests/packaging.py backups/studio-source-*.tar.gz
+      - run: /usr/bin/python3 -B ops/verify-release.py backups/studio-source-*.tar.gz
+      - uses: actions/upload-artifact@v4
+        with:
+          name: studio-source
+          path: backups/studio-source-*.tar.gz
+          if-no-files-found: error
+          retention-days: 7

@@ -1,0 +1,32 @@
+test_all_ratios (test_features.Features.test_all_ratios) ... ok
+test_audio_export (test_features.Features.test_audio_export) ... ok
+test_budget_reserves_uncertain_attempts_and_duplicates (test_features.Features.test_budget_reserves_uncertain_attempts_and_duplicates) ... ok
+test_merge (test_features.Features.test_merge) ... ok
+test_provider_contracts (test_features.Features.test_provider_contracts) ... ok
+test_reopen_versions_and_conflict (test_features.Features.test_reopen_versions_and_conflict) ... ok
+test_resume (test_features.Features.test_resume) ... ok
+test_speech_receipt_and_no_retry (test_features.Features.test_speech_receipt_and_no_retry) ... ok
+test_unsafe_media (test_features.Features.test_unsafe_media) ... ok
+test_mp3 (test_studio.Core.test_mp3) ... ok
+test_multipart (test_studio.Core.test_multipart) ... ok
+test_no_retry_or_external_errors (test_studio.Core.test_no_retry_or_external_errors) ... ok
+test_reference_limits (test_studio.Core.test_reference_limits) ... ok
+test_assets (test_studio.LocalServer.test_assets) ... ok
+test_create (test_studio.LocalServer.test_create) ... ok
+test_invalid_input (test_studio.LocalServer.test_invalid_input) ... ok
+test_list (test_studio.LocalServer.test_list) ... ok
+test_mp3_endpoint (test_studio.LocalServer.test_mp3_endpoint) ... ok
+test_saved_and_inline (test_studio.LocalServer.test_saved_and_inline) ... ok
+test_security (test_studio.LocalServer.test_security) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 6.383s
+
+OK
+PASS: splitting, Unicode, selection, WAV assembly and joins.
+PASS navigation, persistence, reference, mocked speech pause/resume, split, undo, MP3
+PASS MediaRecorder with a silent virtual input
+PASS mocked writing, skill comparison, interview, transcription, SRT, translation
+PASS podcast, generated audio selection, rendered video playback metadata and MP4
+PASS consent, reload while paused, spending limit
+PASS backup reimport, menu, 15 workspaces at desktop and phone widths []

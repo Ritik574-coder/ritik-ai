@@ -1,0 +1,20 @@
+[Unit]
+Description=Ritik Studio reminders and local media recovery
+After=local-fs.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Documents/VoiceStudio
+ExecStart=/usr/bin/python3 -B studio.py --worker
+EnvironmentFile=-%h/.config/ritik-studio/worker.env
+Restart=on-failure
+RestartSec=15
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=%h/Documents/VoiceStudio/.studio
+RestrictSUIDSGID=yes
+
+[Install]
+WantedBy=default.target

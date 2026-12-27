@@ -1,0 +1,111 @@
+body.planning {
+  --nav: 0px;
+  --bar: 54px;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100vh;
+  height: 100dvh;
+}
+#phoneBar {
+  display: flex;
+  flex: none;
+  height: var(--bar);
+  justify-content: space-between;
+  gap: 6px;
+  padding: 0 12px;
+}
+#phoneBar .brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0;
+  font-size: 19px;
+}
+#phoneBar .brand img {
+  width: 29px;
+}
+#main,
+#workspace,
+.wrap {
+  padding: 0;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  max-width: none;
+}
+#workspace .chatShell {
+  min-height: 300px;
+  height: calc(100dvh - var(--bar));
+}
+#workspace .chatIntro h1 {
+  font-size: 24px;
+}
+#workspace .chatIntro p {
+  max-width: 300px;
+}
+#workspace .chatCaption {
+  font-size: 11px;
+  padding-bottom: 2px;
+}
+#workspace .chatComposer .line {
+  gap: 5px;
+}
+#workspace .chatComposer select {
+  max-width: min(28vw, 145px);
+  padding: 6px 3px;
+}
+#workspace .chatComposer textarea {
+  font-size: 16px;
+}
+#workspace .chatComposer button:has(svg):not(:has(span)) {
+  padding: 6px;
+}
+#workspace .chatComposer .line .spacer {
+  display: none;
+}
+#workspace .chatComposer .primary {
+  margin-left: auto;
+}
+#workspace .chatMark {
+  padding: 10px;
+}
+#workspace .chatBar b {
+  max-width: 24vw;
+}
+#workspace #chatStream {
+  overscroll-behavior: contain;
+}
+#modal .mobileRow {
+  overflow-wrap: anywhere;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+#modal .mobileRow p {
+  white-space: pre-wrap;
+  max-height: 32vh;
+  overflow: auto;
+}
+#modal .mobileRow .line {
+  flex-wrap: wrap;
+}
+#modal input,
+#modal select,
+#modal textarea {
+  font-size: 16px;
+}
+@media (max-height: 590px) {
+  #workspace .chatComposer textarea {
+    min-height: 48px;
+    height: 48px;
+  }
+  #workspace .chatBottom {
+    padding: 4px 8px;
+  }
+  #workspace .chatIntro {
+    justify-content: flex-start;
+  }
+  #workspace .chatCaption {
+    display: none;
+  }
+}

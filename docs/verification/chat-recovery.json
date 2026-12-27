@@ -1,0 +1,8 @@
+{
+  "backup_files_verified": 135,
+  "previous_tables_compared": 24,
+  "comparisons": "Bidirectional EXCEPT, excluding SQLite/FTS internals and three new metadata keys",
+  "open_passes": 2,
+  "integrity": "ok",
+  "foreign_key_issues": 0
+}

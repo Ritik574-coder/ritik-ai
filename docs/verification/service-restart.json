@@ -1,0 +1,7 @@
+{
+  "manager": "systemd --user",
+  "restarts": 1,
+  "scheduled_reports": 1,
+  "distinct_notices": 2,
+  "external_discovery": false
+}

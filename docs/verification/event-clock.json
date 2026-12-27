@@ -1,0 +1,22 @@
+{
+  "elapsed_seconds": 180.001,
+  "cpu_seconds": 0.06,
+  "cpu_percent_one_core": 0.0333,
+  "initial_high_water_kib": 37176,
+  "peak_rss_kib": 37176,
+  "initial_db_bytes": 270336,
+  "final_db_bytes": 270336,
+  "delivery_lag_seconds": [
+    0.674,
+    8.693,
+    7.733,
+    7.751,
+    7.777,
+    7.823,
+    7.855,
+    7.879
+  ],
+  "unique_reminders": 8,
+  "finite_series": 4,
+  "discovery_enabled": false
+}

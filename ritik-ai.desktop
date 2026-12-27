@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Ritik AI
+Comment=Chat, research, plan projects and create media
+Exec=/usr/bin/python3 -B studio.py --open
+Icon=ritik-ai
+Categories=Office;
+Keywords=Ritik AI;Chat;Data;Research;Voice;Podcast;
+StartupWMClass=ritik-ai
+Terminal=false
+StartupNotify=false

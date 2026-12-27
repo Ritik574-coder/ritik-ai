@@ -1,0 +1,2 @@
+PASS mixed files in Chat, planner and dataset library, per-file failures, persistence, raw data exclusion, layout and accessibility
+PASS full-file scorecard with reference and history

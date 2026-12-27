@@ -1,0 +1,32 @@
+{
+  "verified_files": 135,
+  "original_media_matches": 134,
+  "restored_into_clean_directory": true,
+  "migration_passes": 2,
+  "identical_preexisting_tables": [
+    "activity",
+    "assets",
+    "discovery",
+    "docs",
+    "edges",
+    "executions",
+    "items",
+    "metadata",
+    "notices",
+    "render_presets",
+    "render_reviews",
+    "renders",
+    "schedules",
+    "searchItems",
+    "sessions",
+    "snapshots",
+    "sources",
+    "spaces",
+    "tools",
+    "usage"
+  ],
+  "excluded_metadata_key": "qualitySchema",
+  "quality_schema": 1,
+  "integrity": "ok",
+  "foreign_key_violations": 0
+}

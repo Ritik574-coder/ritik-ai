@@ -1,0 +1,24 @@
+{
+  "checked": "2026-12-26T03:50:17.684430+00:00",
+  "queries": [
+    "data engineering",
+    "data warehouse"
+  ],
+  "indexes": [
+    "Wikipedia",
+    "Crossref",
+    "GitHub"
+  ],
+  "failed": [],
+  "per_index": {
+    "Wikipedia": 6,
+    "Crossref": 6,
+    "GitHub": 4
+  },
+  "per_query": {
+    "data engineering": 8,
+    "data warehouse": 8
+  },
+  "results": 16,
+  "model_requests": 0
+}

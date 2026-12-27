@@ -1,0 +1,20 @@
+[
+  {
+    "job": "discover",
+    "status": "Success",
+    "ended": 1798189146.5197675,
+    "summary": "4 new records from 4 public repositories"
+  },
+  {
+    "job": "verify",
+    "status": "Success",
+    "ended": 1798189144.1946144,
+    "summary": "5 available of 5 checked"
+  },
+  {
+    "job": "releases",
+    "status": "Success",
+    "ended": 1798189141.8783734,
+    "summary": "2 version dates from 2 repositories"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "simulated_days": 430,
+  "spaces": 2,
+  "ticks": 860,
+  "unique_inbox_entries": 888,
+  "successful_weekly_reports": 124,
+  "integrity": "ok",
+  "elapsed_s": 12.05,
+  "peak_process_kib": 22348
+}
