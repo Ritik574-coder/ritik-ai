@@ -3,6 +3,7 @@
 import base64
 import io
 import json
+import random
 import subprocess
 import sys
 import tempfile
@@ -31,7 +32,12 @@ class Features(unittest.TestCase):
         store.ROOT = Path(temp.name)
         self.addCleanup(setattr, store, "ROOT", original)
         self.d = {"project": str(uuid.uuid4()), "request": str(uuid.uuid4())}
-        self.source = media.wav(bytes(48000 * 2))
+        pcm = bytearray()
+        noise = random.Random(0)
+        for i in range(48000):
+            sample = noise.randrange(-16000, 16001)
+            pcm.extend(sample.to_bytes(2, "little", signed=True))
+        self.source = media.wav(bytes(pcm))
         self.name = store.put(self.source, "wav")
 
     def test_reopen_versions_and_conflict(self):

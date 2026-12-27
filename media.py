@@ -246,6 +246,7 @@ def apply_effects(d, path, duration):
         chain.append(knob + "=g=" + str(number(d.get(knob, 0), -15, 15)))
     if d.get("compress"):
         chain.append("acompressor=threshold=0.15:ratio=3:attack=10:release=180")
+    chain.append("atempo=" + str(number(d.get("speed", 1), 0.5, 2)))
     if d.get("normalize"):
         chain.append("loudnorm=I=-16:TP=-1.5:LRA=11")
     for side in ("in", "out"):
@@ -257,7 +258,6 @@ def apply_effects(d, path, duration):
     chain.extend(
         [
             "volume=" + str(number(d.get("gain", 1), 0, 4)),
-            "atempo=" + str(number(d.get("speed", 1), 0.5, 2)),
         ]
     )
     graph = "[0:a]" + ",".join(chain)
